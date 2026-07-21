@@ -36,7 +36,7 @@ Mastodon.py==1.8.1
 # homeassistant.components.seven_segments
 # homeassistant.components.sighthound
 # homeassistant.components.tensorflow
-Pillow==10.3.0
+Pillow==12.3.0
 
 # homeassistant.components.plex
 PlexAPI==4.15.13
