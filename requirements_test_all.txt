@@ -910,7 +910,7 @@ homeconnect==0.7.2
 homematicip==1.1.1
 
 # homeassistant.components.remember_the_milk
-httplib2==0.20.4
+httplib2==0.32.0
 
 # homeassistant.components.huawei_lte
 huawei-lte-api==1.7.3
